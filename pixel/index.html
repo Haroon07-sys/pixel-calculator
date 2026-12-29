@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pixel Calculator – Free Scientific Calculator & Unit Converter (APK Download)</title>
-<meta name="description" content="Download Pixel Calculator for Android: a free, offline scientific calculator and unit converter with themes, history, notes and achievements. No ads, no account.">
+<meta name="description" content="Download Pixel Calculator for Android: a free, offline scientific calculator and unit converter with themes, history, notes and achievements. No account needed.">
 <meta name="theme-color" content="#f6f0ff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1b1730" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://haroon07-sys.github.io/pixel-calculator/">
@@ -14,11 +14,11 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pixel Calculator">
 <meta property="og:title" content="Pixel Calculator – Free Scientific Calculator & Unit Converter">
-<meta property="og:description" content="Free, offline and ad-free. Scientific keypad, unit converter, themes, history, notes. Download the APK.">
+<meta property="og:description" content="Free and works offline. Scientific keypad, unit converter, themes, history, notes. Download the APK.">
 <meta property="og:url" content="https://haroon07-sys.github.io/pixel-calculator/">
 <meta property="og:image" content="https://haroon07-sys.github.io/pixel-calculator/icons/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Pixel Calculator", "operatingSystem": "ANDROID", "applicationCategory": "UtilitiesApplication", "softwareVersion": "1.3", "downloadUrl": "https://haroon07-sys.github.io/pixel-calculator/PixelCalculator.apk", "fileSize": "109KB", "url": "https://haroon07-sys.github.io/pixel-calculator/", "description": "Free offline scientific calculator and unit converter for Android with themes, history, notes and achievements.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "image": "https://haroon07-sys.github.io/pixel-calculator/icons/og-image.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Pixel Calculator", "operatingSystem": "ANDROID", "applicationCategory": "UtilitiesApplication", "softwareVersion": "1.5", "downloadUrl": "https://haroon07-sys.github.io/pixel-calculator/PixelCalculator.apk", "fileSize": "109KB", "url": "https://haroon07-sys.github.io/pixel-calculator/", "description": "Free offline scientific calculator and unit converter for Android with themes, history, notes and achievements.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "image": "https://haroon07-sys.github.io/pixel-calculator/icons/og-image.png"}</script>
 <style>
 @font-face{font-family:'Pixelify Sans';font-weight:400;font-display:swap;src:url(fonts/pixelify-sans-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Pixelify Sans';font-weight:700;font-display:swap;src:url(fonts/pixelify-sans-latin-700-normal.woff2) format('woff2')}
@@ -49,6 +49,17 @@ header{padding:16px 0}
 nav a{font-family:'Pixelify Sans',monospace;font-weight:700;font-size:17px;text-decoration:none;margin-left:16px;padding:4px 2px;border-bottom:3px solid transparent}
 nav a:hover,nav a:focus-visible{border-bottom-color:var(--violet)}
 @media (max-width:560px){nav a{margin-left:0;margin-right:14px}}
+
+/* listed-on */
+.listings{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.listing-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px 18px;background:var(--card);border:4px solid var(--bd);box-shadow:6px 6px 0 var(--bd);text-decoration:none;color:var(--text);transition:transform .08s steps(2),box-shadow .08s steps(2)}
+.listing-card:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--bd)}
+.listing-card:active{transform:translate(6px,6px);box-shadow:0 0 0 var(--bd)}
+.listing-card:focus-visible{outline:4px solid var(--yellow);outline-offset:4px}
+.listing-card img{height:48px;width:auto;max-width:100%;object-fit:contain}
+.listing-card span{font-family:'Pixelify Sans',monospace;font-weight:700;font-size:16px;color:var(--sub);text-align:center}
+@media (max-width:900px){.listings{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.listings{grid-template-columns:1fr 1fr;gap:14px}.listing-card{padding:18px 12px}.listing-card img{height:40px}}
 
 /* hero */
 .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;padding:28px 0 52px;position:relative}
@@ -117,7 +128,7 @@ footer a{font-family:'Pixelify Sans',monospace;font-weight:700;margin-right:18px
 <div class="wrap">
   <div class="hero">
     <div>
-      <span class="eyebrow px">FREE · OFFLINE · NO ADS</span>
+      <span class="eyebrow px">FREE · OFFLINE</span>
       <h1>The <span>calculator</span> that does the hard stuff.</h1>
       <p class="lead">A fast, good-looking calculator with a full scientific keypad, a unit converter, themes, history, notes and achievements. Tiny download, works without internet.</p>
       <div class="btns">
@@ -127,7 +138,7 @@ footer a{font-family:'Pixelify Sans',monospace;font-weight:700;margin-right:18px
         </a>
         <a class="btn" href="app/index.html">Open web version</a>
       </div>
-      <ul class="chips" aria-label="App details"><li>v1.3</li><li>Android 5.0+</li><li>109 KB</li><li>100% free</li></ul>
+      <ul class="chips" aria-label="App details"><li>v1.5</li><li>Android 5.0+</li><li>5 MB</li><li>100% free</li></ul>
     </div>
     <div class="art-wrap">
       <svg class="art" viewBox="0 0 24 30" shape-rendering="crispEdges" role="img" aria-label="Pixel art calculator"><rect x="3" y="0" width="18" height="30" fill="#2b1a68"/><rect x="2" y="1" width="20" height="28" fill="#2b1a68"/><rect x="1" y="2" width="22" height="26" fill="#2b1a68"/><rect x="4" y="1" width="16" height="28" fill="#ffffff"/><rect x="3" y="2" width="18" height="26" fill="#ffffff"/><rect x="2" y="3" width="20" height="24" fill="#ffffff"/><rect x="4" y="3" width="16" height="7" fill="#d5e3ff"/><rect x="6" y="4" width="1" height="1" fill="#2b1a68"/><rect x="7" y="4" width="1" height="1" fill="#2b1a68"/><rect x="8" y="4" width="1" height="1" fill="#2b1a68"/><rect x="8" y="5" width="1" height="1" fill="#2b1a68"/><rect x="6" y="6" width="1" height="1" fill="#2b1a68"/><rect x="7" y="6" width="1" height="1" fill="#2b1a68"/><rect x="8" y="6" width="1" height="1" fill="#2b1a68"/><rect x="8" y="7" width="1" height="1" fill="#2b1a68"/><rect x="6" y="8" width="1" height="1" fill="#2b1a68"/><rect x="7" y="8" width="1" height="1" fill="#2b1a68"/><rect x="8" y="8" width="1" height="1" fill="#2b1a68"/><rect x="10" y="8" width="1" height="1" fill="#2b1a68"/><rect x="13" y="4" width="1" height="1" fill="#2b1a68"/><rect x="12" y="5" width="1" height="1" fill="#2b1a68"/><rect x="13" y="5" width="1" height="1" fill="#2b1a68"/><rect x="13" y="6" width="1" height="1" fill="#2b1a68"/><rect x="13" y="7" width="1" height="1" fill="#2b1a68"/><rect x="12" y="8" width="1" height="1" fill="#2b1a68"/><rect x="13" y="8" width="1" height="1" fill="#2b1a68"/><rect x="14" y="8" width="1" height="1" fill="#2b1a68"/><rect x="16" y="4" width="1" height="1" fill="#2b1a68"/><rect x="18" y="4" width="1" height="1" fill="#2b1a68"/><rect x="16" y="5" width="1" height="1" fill="#2b1a68"/><rect x="18" y="5" width="1" height="1" fill="#2b1a68"/><rect x="16" y="6" width="1" height="1" fill="#2b1a68"/><rect x="17" y="6" width="1" height="1" fill="#2b1a68"/><rect x="18" y="6" width="1" height="1" fill="#2b1a68"/><rect x="18" y="7" width="1" height="1" fill="#2b1a68"/><rect x="18" y="8" width="1" height="1" fill="#2b1a68"/><rect x="4" y="11" width="3" height="3" fill="#f6b8d8"/><rect x="4" y="11" width="1" height="1" fill="#ffffff"/><rect x="8" y="11" width="3" height="3" fill="#f6b8d8"/><rect x="8" y="11" width="1" height="1" fill="#ffffff"/><rect x="12" y="11" width="3" height="3" fill="#f6b8d8"/><rect x="12" y="11" width="1" height="1" fill="#ffffff"/><rect x="16" y="11" width="3" height="3" fill="#a9c8ff"/><rect x="16" y="11" width="1" height="1" fill="#ffffff"/><rect x="4" y="15" width="3" height="3" fill="#e4dcf7"/><rect x="4" y="15" width="1" height="1" fill="#ffffff"/><rect x="8" y="15" width="3" height="3" fill="#e4dcf7"/><rect x="8" y="15" width="1" height="1" fill="#ffffff"/><rect x="12" y="15" width="3" height="3" fill="#e4dcf7"/><rect x="12" y="15" width="1" height="1" fill="#ffffff"/><rect x="16" y="15" width="3" height="3" fill="#a9c8ff"/><rect x="16" y="15" width="1" height="1" fill="#ffffff"/><rect x="4" y="19" width="3" height="3" fill="#e4dcf7"/><rect x="4" y="19" width="1" height="1" fill="#ffffff"/><rect x="8" y="19" width="3" height="3" fill="#e4dcf7"/><rect x="8" y="19" width="1" height="1" fill="#ffffff"/><rect x="12" y="19" width="3" height="3" fill="#e4dcf7"/><rect x="12" y="19" width="1" height="1" fill="#ffffff"/><rect x="16" y="19" width="3" height="3" fill="#a9c8ff"/><rect x="16" y="19" width="1" height="1" fill="#ffffff"/><rect x="4" y="23" width="3" height="3" fill="#e4dcf7"/><rect x="4" y="23" width="1" height="1" fill="#ffffff"/><rect x="8" y="23" width="3" height="3" fill="#e4dcf7"/><rect x="8" y="23" width="1" height="1" fill="#ffffff"/><rect x="12" y="23" width="3" height="3" fill="#e4dcf7"/><rect x="12" y="23" width="1" height="1" fill="#ffffff"/><rect x="16" y="23" width="3" height="3" fill="#b9a6ff"/><rect x="16" y="23" width="1" height="1" fill="#ffffff"/></svg>
@@ -146,38 +157,65 @@ footer a{font-family:'Pixelify Sans',monospace;font-weight:700;margin-right:18px
     <div class="card"><div class="ic" aria-hidden="true">🎨</div><h3>Make it yours</h3><p>Light and dark mode, six pastel colour themes, pill, square or circle keys, and a Large mode for bigger buttons.</p></div>
     <div class="card"><div class="ic" aria-hidden="true">📝</div><h3>History &amp; notes</h3><p>Tap any past result to use it again, and jot quick notes right on the calculator.</p></div>
     <div class="card"><div class="ic" aria-hidden="true">🏆</div><h3>Achievements &amp; streaks</h3><p>Unlock badges as you calculate and keep your daily streak going. A tiny reward for every sum.</p></div>
-    <div class="card"><div class="ic" aria-hidden="true">🔒</div><h3>Private &amp; offline</h3><p>No ads, no account, no tracking. It works without internet and everything stays on your phone. <a href="privacy.html">Read the privacy policy</a>.</p></div>
+    <div class="card"><div class="ic" aria-hidden="true">🔒</div><h3>No account, works offline</h3><p>No sign-up needed. It works without internet and your notes and history stay on your phone. The Android app shows ads. <a href="privacy.html">Read the privacy policy</a>.</p></div>
   </div>
 </div></section>
 
 <section id="screens"><div class="wrap">
   <h2>Screenshots</h2>
   <p class="sec-sub">Swipe to see more.</p>
-  <div class="shots" tabindex="0" aria-label="App screenshots"><img src="framed/01-calculator.png" width="270" height="480" loading="lazy" alt="Standard calculator showing 1,250 × 12 + 340 = 15,340"><img src="framed/02-scientific.png" width="270" height="480" loading="lazy" alt="Scientific keypad with sin, cos, tan, log, ln, brackets and inverse"><img src="framed/03-dark-scientific.png" width="270" height="480" loading="lazy" alt="Dark mode scientific calculator with the green theme"><img src="framed/04-converter.png" width="270" height="480" loading="lazy" alt="Unit converter turning 36.6 °C into °F"><img src="framed/05-themes.png" width="270" height="480" loading="lazy" alt="Theme picker with colours and pill, square and circle button shapes"><img src="framed/06-history.png" width="270" height="480" loading="lazy" alt="Achievements and daily streak screen"><img src="framed/07-achievements.png" width="270" height="480" loading="lazy" alt="Standard calculator showing 1,250 × 12 + 340 = 15,340"><img src="framed/08-notes.png" width="270" height="480" loading="lazy" alt="Standard calculator showing 1,250 × 12 + 340 = 15,340"></div>
+  <div class="shots" tabindex="0" aria-label="App screenshots"><img src="framed-screenshots/01-calculator.png" width="270" height="480" loading="lazy" alt="Standard calculator showing 1,250 × 12 + 340 = 15,340"><img src="framed-screenshots/02-scientific.png"270" height="480" loading="lazy" alt="Scientific keypad with sin, cos, tan, log, ln, brackets and inverse"><img src="framed-screenshots/03-dark-scientific.png" width="270" height="480" loading="lazy" alt="Dark mode scientific calculator with the green theme"><img src="framed-screenshots/04-converter.png" width="270" height="480" loading="lazy" alt="Unit converter turning 36.6 °C into °F"><img src="framed-screenshots/05-themes.png" width="270" height="480" loading="lazy" alt="Theme picker with colours and pill, square and circle button shapes"><img src="framed-screenshots/06-settings.png" width="270" height="480" loading="lazy" alt="Achievements and daily streak screen"><img src="framed-screenshots/07-skin.png" width="270" height="480" loading="lazy" alt="Standard calculator showing 1,250 × 12 + 340 = 15,340"><img src="framed-screenshots/08-palette.png" width="270" height="480" loading="lazy" alt="Standard calculator showing 1,250 × 12 + 340 = 15,340"></div>
 </div></section>
 
 <section id="install"><div class="wrap">
   <h2>How to install</h2>
   <p class="sec-sub">It takes less than a minute.</p>
   <ol class="steps">
-    <li><div><strong>Download the APK.</strong> Tap the <em>Download APK</em> button. The file is about 109 KB.</div></li>
+    <li><div><strong>Download the APK.</strong> Tap the <em>Download APK</em> button.</div></li>
     <li><div><strong>Open it.</strong> If Android asks, allow your browser or file manager to <em>install unknown apps</em> — it's a one-time switch.</div></li>
     <li><div><strong>Tap Install.</strong> That's it — open Pixel Calculator from your app drawer.</div></li>
   </ol>
   <p class="note">Android may warn you because the app doesn't come from the Play Store. That's normal for any APK you install yourself.</p>
-  <code class="direct">https://haroon07-sys.github.io/pixel-calculator/PixelCalculator.apk</code>
+  <code class="direct">https://github.com/Haroon07-sys/pixel-calculator</code>
+</div></section>
+
+<!-- NEW: Listed On section -->
+<section id="listed"><div class="wrap">
+  <h2>Listed On</h2>
+  <p class="sec-sub">Pixel Calculator has been featured and listed across these platforms.</p>
+  <div class="listings">
+    <a class="listing-card" href="https://startupfa.me" target="_blank" rel="noopener">
+      <img src="listed logo/startup fame.webp" alt="Featured on Startup Fame" loading="lazy">
+      <span>Startup Fame</span>
+    </a>
+    <a class="listing-card" href="https://appgallery.huawei.com/app/C119625397?sharePrepath=ag" target="_blank" rel="noopener">
+      <img src="listed logo/huawei_appgallery.png" alt="Huawei App Store" loading="lazy">
+      <span>Huawei App Store</span>
+    </a>
+    <a class="listing-card" href="https://rookieenough.github.io/Orion-Data/app/?id=pixel-calculator" target="_blank" rel="noopener">
+      <img src="listed logo/orion_store.png" alt="Orion App Store" loading="lazy">
+      <span>Orion App Store</span>
+    </a>
+    <a class="listing-card" href="https://www.amazon.com/dp/B0HP81YKXX?path=%2Fdp%2FB0HP81YKXX&useRedirectOnSuccess=1&ref_=mas_buy_sign_in" target="_blank" rel="noopener">
+      <img src="listed logo/amazon_appstore.png" alt="Amazon Appstore" loading="lazy">
+      <span>Amazon Appstore</span>
+    </a>
+    <a class="listing-card" href="https://haroon0.itch.io/pixel-calculator" target="_blank" rel="noopener">
+      <img src="listed logo/itch_io.png" alt="Itch.io" loading="lazy">
+      <span>Itch.io</span>
+    </a>
+  </div>
 </div></section>
 
 <section id="details"><div class="wrap">
   <h2>App details</h2>
   <p class="sec-sub">Check the file before you install.</p>
   <table>
-    <tr><th>Version</th><td>1.3</td></tr>
-    <tr><th>Size</th><td>109 KB</td></tr>
+    <tr><th>Version</th><td>1.5</td></tr>
     <tr><th>Works on</th><td>Android 5.0 and newer (phones and tablets)</td></tr>
     <tr><th>Package name</th><td>com.pixelcalc.app</td></tr>
-    <tr><th>Permissions</th><td>Vibration only (for key-tap feedback)</td></tr>
-    <tr><th>Price</th><td>Free, no ads, no in-app purchases</td></tr>
+    <tr><th>Permissions</th><td>Vibration (key-tap feedback) and internet access (for the ad banner)</td></tr>
+    <tr><th>Price</th><td>Free, supported by ads, no in-app purchases</td></tr>
     <tr><th>SHA-256</th><td><code>ee9e1d4adeafa272bf5626d38483b991b6b721c27107777a99b3e0354a25318b</code></td></tr>
   </table>
 </div></section>
